@@ -46,6 +46,9 @@ stateDiagram-v2
 
 ## 5. Screenshots
 *(Please drag and drop your screenshots here before submission)*
-- `[Screenshot A: Streamed response with tool card]`
-- `[Screenshot B: Trace timeline]`
-- `[Screenshot C: Context inspector showing a diff]`
+- `<img width="1532" height="898" alt="image" src="https://github.com/user-attachments/assets/e3b2128d-39e4-4321-9868-7ae464902209" />
+`
+- `<img width="1434" height="918" alt="image" src="https://github.com/user-attachments/assets/94be0e6d-b9e7-4f5e-9240-b7591b2d124b" />
+`
+- `<img width="1358" height="873" alt="image" src="https://github.com/user-attachments/assets/137aa8f9-1362-4983-a163-6b9a7050760b" />
+`
